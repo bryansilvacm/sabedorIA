@@ -80,3 +80,55 @@ Nesse cenário, a IA não escolheu uma profissão pelo usuário. Em vez disso, a
 A Análise de Dados foi associada ao pensamento de Aristóteles, destacando características como organização, observação, lógica e análise sistemática. Já a Cybersecurity foi relacionada à visão de Nietzsche, enfatizando aspectos como vigilância, questionamento constante, superação de desafios e capacidade de identificar vulnerabilidades.
 
 Ao final, o assistente conclui que a decisão deve considerar não apenas as habilidades do usuário, mas também aquilo que desperta maior interesse e realização pessoal, mantendo coerência com os princípios apresentados ao longo da conversa.
+
+# Conclusão
+
+O desenvolvimento deste projeto demonstrou o potencial do **NotebookLM** como uma ferramenta capaz de transformar conteúdos teóricos em uma base de conhecimento conversacional, organizada e fundamentada em fontes confiáveis. Ao reunir obras, biografias e materiais de apoio sobre grandes filósofos, foi possível criar um assistente especializado que incentiva o pensamento crítico e aproxima a filosofia dos desafios enfrentados no cotidiano.
+
+Embora o objetivo inicial fosse apenas treinar uma IA em um contexto específico, os testes evidenciaram que a ferramenta é capaz de estabelecer conexões relevantes entre conceitos filosóficos clássicos e situações atuais, oferecendo diferentes perspectivas para auxiliar o usuário em seu processo de reflexão, sem substituir sua autonomia na tomada de decisões.
+
+Como resultado do desenvolvimento deste projeto, foram produzidos os seguintes artefatos de apoio ao aprendizado:
+
+## Resumo estruturado do assunto
+
+* Organização do conhecimento filosófico em uma base especializada;
+* Integração de biografias, obras clássicas e conteúdos educativos sobre Sócrates, Platão, Aristóteles e Friedrich Nietzsche;
+* Demonstração da capacidade do NotebookLM em relacionar conceitos antigos a problemas contemporâneos;
+* Validação da IA por meio de estudos de caso envolvendo escolhas profissionais, autoconhecimento e desenvolvimento pessoal;
+* Consolidação de um assistente voltado à reflexão e ao pensamento crítico.
+
+## Glossário dos principais conceitos aprendidos
+
+Durante o desenvolvimento do projeto foram explorados diversos conceitos fundamentais da filosofia, entre eles:
+
+* Autoconhecimento; <br>
+* Método Socrático;<br>
+* Virtude;<br>
+* Ética;<br>
+* Justiça;<br>
+* Teoria das Ideias;<br>
+* Pensamento Crítico;<br>
+* Justo Meio;<br>
+* Niilismo;<br>
+* Vontade de Potência;<br>
+* Superação;<br>
+* Propósito;<br>
+* Felicidade;<br>
+* Política;<br>
+* Filosofia como ferramenta para tomada de decisão.<br>
+
+## Prompts reutilizáveis para futuras revisões
+
+Para facilitar novos estudos e explorar diferentes possibilidades do assistente, foram definidos prompts reutilizáveis, como:
+
+* **Compare** como cada filósofo responderia ao seguinte problema: *[tema]*.
+* **Analise** esta situação utilizando exclusivamente os conceitos presentes nas fontes do notebook.
+* **Quais semelhanças e diferenças** existem entre Sócrates, Platão, Aristóteles e Nietzsche sobre *[tema]*?
+* **Como cada filósofo definiria** felicidade, propósito ou sucesso?
+* **Simule uma mesa-redonda** entre os filósofos debatendo *[tema]*.
+* **Relacione** os ensinamentos filosóficos com um problema comum enfrentado por jovens adultos na atualidade.
+* **Apresente** citações ou trechos das obras que fundamentem a resposta.
+* **Resuma** os principais conceitos relacionados ao tema *[tema]* em linguagem simples.
+* **Monte** um plano de estudos sobre [tema] seguindo pilares que os filósofos consideram importantes para o aprendizado.
+
+Esses materiais tornam o NotebookLM não apenas uma ferramenta de consulta, mas também um ambiente de aprendizagem contínua, permitindo revisões futuras, aprofundamento dos estudos e aplicação prática dos conhecimentos filosóficos em diferentes contextos.
